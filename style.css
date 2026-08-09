@@ -1,0 +1,88 @@
+body {
+    background-color: black;
+    color: rgb(174, 219, 115);
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    padding: 40;
+}
+.MUSIC.PLAYER {
+    position: absolute;
+    right: 4%;
+    top: 6%;
+    width: 36%;
+    height: 87%;
+    border: 2px solid #077428;
+    border-radius: 35px;
+    text-align: center;
+    padding: 25px;
+    background: #05050d;
+}
+.MUSIC.PLAYER h5 {
+    color: #3bdd0a;
+    font-size: 20px;
+    margin-bottom: 08px;
+}
+.title {
+    width: 220px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 2px solid #abff5c;
+    margin: 20px auto;
+}
+.MUSIC.PLAYER h1 {
+    font-size: 32px;
+    margin: 5px;
+}
+.MUSIC.PLAYER h3 {
+    color: #b3ff5c;
+    font-size: 20px;
+}
+.MUSIC.PLAYER audio {
+    width: 80%;
+    margin-top: 25px;
+}
+.text {
+    position: absolute;
+    left: 25%;
+    top: 38%;
+    text-align: center;
+    text-shadow: greenyellow;
+}
+.heading1 {
+    font-size: 65px;
+    font-style: italic;
+}
+.heading1::first-line {
+    color: rgb(59, 219, 10);
+}
+.heading2 {
+    font-size: 23px;
+    font-weight: normal;
+    margin-top: 65px;
+}
+.title {
+    width: 220px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 2px solid #abff5c;
+    margin: 20px auto;
+}
+.text::after {
+    display: block;
+    width: 320px;
+    height: 2px;
+    background: #c85cff;
+    margin: -45px auto 40px;
+}
+.main img {
+    position: absolute;
+    top: 20px;
+    left: 340px;
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid limegreen;
+}
